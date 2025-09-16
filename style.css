@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+h1 {
+  position: absolute;
+  top: 40px;
+  font-size: 3em;
+  color: #ff2e80;
+  text-shadow: 0 0 10px #ff2e80, 0 0 20px #ff5fa2;
+  animation: latido 1.5s infinite;
+  font-family: 'Comic Sans MS', cursive;
+  z-index: 10;
+}
+
+@keyframes latido {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+.spiderman {
+  position: absolute;
+  bottom: 50px;
+  width: 150px;
+  animation: balanceo 4s infinite ease-in-out;
+  z-index: 5;
+}
+
+@keyframes balanceo {
+  0%   { transform: translateX(-100px) rotate(-15deg); }
+  50%  { transform: translateX(100px) rotate(15deg); }
+  100% { transform: translateX(-100px) rotate(-15deg); }
+}
+
+body {
+  margin: 0;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+h1 {
+  position: absolute;
+  top: 40px;
+  font-size: 2.5em;
+  color: #ffcc00;
+  text-shadow: 0 0 10px #ffcc00, 0 0 20px #ffaa00;
+  animation: latido 2s infinite;
+  font-family: 'Comic Sans MS', cursive;
+  z-index: 10;
+}
+h2 {
+  position: absolute;
+  top: 30px;
+  font-size: 2.5em;
+  color: #2f3ec4;
+  text-shadow: 0 0 10px #ffcc00, 0 0 40px #ffaa00;
+  animation: latido 2s infinite;
+  font-family: 'Comic Sans MS', cursive;
+  z-index: 10;
+}
+
+@keyframes latido {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+canvas {
+  position: absolute;
+  top: 100px;
+  left: 100px;
+   text-align: center;         /* centra el texto */
+  max-width: 900px;           /* ancho máximo */
+  margin: 100px auto;          /* centra el bloque */
+}
+.contenedor-texto {
+  text-align: center;         /* centra el texto */
+  max-width: 600px;           /* ancho máximo */
+  margin: 40px auto;          /* centra el bloque */
+  color: gold;
+  font-family: 'Comic Sans MS', cursive;
+  text-shadow: 0 0 10px orange, 0 0 20px gold;
+}
+
+.contenedor-texto h1 {
+  font-size: 4em;
+  margin-bottom: 10px;
+}
+
+.contenedor-texto p {
+     text-align: center;
+  font-size: 1.2em;
+  line-height: 1.6em;
+  padding: 10 100px;
+}
+
